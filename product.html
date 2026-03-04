@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商品頁 - Studio 89</title>
+<style>
+body{margin:0;font-family:Arial;background:#111;color:#fff}
+header{display:flex;justify-content:space-between;padding:20px 50px;background:#000}
+.container{display:flex;gap:50px;padding:60px}
+.btn{background:#d4af37;padding:12px 25px;color:#000;border:none;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+<h2>Studio 89</h2>
+<a href="cart.html">購物車</a>
+</header>
+
+<div class="container">
+<div>
+<img src="https://via.placeholder.com/400" width="400">
+</div>
+<div>
+<h1>Oversize Tee</h1>
+<p>NT$ 1280</p>
+<p>高質感純棉材質，寬鬆剪裁，街頭必備單品。</p>
+<br>
+<button class="btn" onclick="addToCart()">加入購物車</button>
+</div>
+</div>
+
+<script>
+function addToCart(){
+localStorage.setItem("product","Oversize Tee - 1280");
+alert("已加入購物車");
+}
+</script>
+
+</body>
+</html>
